@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v1.2.1/VenoX.Launcher.exe",
-  "sha256": "befcf90b99f29ca75b487b204958c451386f32378392b746a169bfd969da87d4",
-  "notes": "Test surumu: otomatik guncelleme akisi dogrulaniyor",
+  "version": "1.2.2",
+  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v1.2.2/VenoX.Launcher.exe",
+  "sha256": "51958c95dcdccb6a8abeb219b91ad29a365267df553333e9efc34d743f1b58a5",
+  "notes": "Tek-ornek kilidi yaris durumu duzeltildi",
   "published": "2026-12-19"
 }
