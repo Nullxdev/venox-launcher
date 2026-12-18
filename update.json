@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v1.2.0/VenoX.Launcher.exe",
-  "sha256": "38afe5d372b89ec14843c3e33fc48e552d2f2e9792fc67e45fcb839615f8f945",
-  "notes": "Kendini guncelleme (Hakkinda > Guncelle), Turkce yer adlari, menu/alt-tab durum algilama, galeri",
+  "version": "1.2.1",
+  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v1.2.1/VenoX.Launcher.exe",
+  "sha256": "2eceb26c7455d8de90c7ca4262396006872e9f32a88410706bba29e83281ddb7",
+  "notes": "Test surumu: otomatik guncelleme akisi dogrulaniyor",
   "published": "2026-12-19"
 }
