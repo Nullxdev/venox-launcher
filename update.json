@@ -1,7 +1,7 @@
 {
-  "version": "2.1.3",
-  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v2.1.3/VenoX.Launcher.exe",
-  "sha256": "b989a01b9810d1e0b33b46dd1bd95b22a2c65736853c23c99e3f51c8293f4721",
-  "notes": "Launcher açıkken de güncelleme denetler (15 dakikada bir + pencere öne gelince). Yeni sürüm çıkınca başlıkta bildirim çıkar; tıkla, Güncelle de — indirir, doğrular, kendini yeniden başlatır.",
+  "version": "2.1.4",
+  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v2.1.4/VenoX.Launcher.exe",
+  "sha256": "8b69a4e0fad29f8899e1a44c5963cab63fc9f7730b06ee7361dd8a2186b9ed58",
+  "notes": "FPS ortalamalari (FG ile/temel) oyun kapandiktan sonra gosterilir; F9 koordinat rozeti duzeltmesi; ilk kurulumda Vodka verisi devralma sorusu; Grafik Ayarlari cerceveli satirlar; Galeri tarih filtresi ve tarih aramasi; akici zoom; Modlar sayfasinda aciklamali mod kartlari ve ac/kapa.",
   "published": "2026-12-20"
 }
