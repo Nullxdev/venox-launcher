@@ -1,7 +1,7 @@
 {
-  "version": "2.1.2",
-  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v2.1.2/VenoX.Launcher.exe",
-  "sha256": "53671da80ea04ce1daec290ab3f4cc93c59fb069564df6791563b929fa082555",
-  "notes": "Galeri telefon kamerası fotoğraflarını da gösteriyor (oyun kaydındaki FOTOGRAPH kapları, salt okunur). Grafik Ayarları: her ayar için FPS etkisi, görüntüye katkısı, varsayılan değer ve tek tık varsayılana dönüş. Cam tema + animasyon düzeltmeleri.",
+  "version": "2.1.3",
+  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v2.1.3/VenoX.Launcher.exe",
+  "sha256": "b989a01b9810d1e0b33b46dd1bd95b22a2c65736853c23c99e3f51c8293f4721",
+  "notes": "Launcher açıkken de güncelleme denetler (15 dakikada bir + pencere öne gelince). Yeni sürüm çıkınca başlıkta bildirim çıkar; tıkla, Güncelle de — indirir, doğrular, kendini yeniden başlatır.",
   "published": "2026-12-20"
 }
