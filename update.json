@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v1.2.3/VenoX.Launcher.exe",
-  "sha256": "81c2600297af0e0723a7bad301b8d1b7b339dda6f358841b2439cc80352bf3f1",
-  "notes": "Guncelleme akisi testi 2",
+  "version": "1.2.4",
+  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v1.2.4/VenoX.Launcher.exe",
+  "sha256": "4393c017e07b357e53778155a15a5c91769985dad0efb96c35f7d544d1591131",
+  "notes": "Launcher güncellemesi artık onay penceresiyle geliyor: yeni sürüm, neler değişti ve Güncelle / Şimdi değil seçenekleri.",
   "published": "2026-12-19"
 }
