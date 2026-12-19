@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
-  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v2.1.0/VenoX.Launcher.exe",
-  "sha256": "312aaf6b26c060a99443d4beedb03094b9ea31af4b82906bb52785f533362dce",
-  "notes": "Yeni launcher (C++/WebView2): cam tema, arka plan slaytlari, Sistem sayfasi (Crash Shield + tanilama), Homestead modu, grafik/kontrol paylasim kodu, tum surumlerin toplam oynama suresi, Turkce yama ac/kapa.",
+  "version": "2.1.1",
+  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v2.1.1/VenoX.Launcher.exe",
+  "sha256": "b0a509e44dbcc3b30f9da6f87314da3d7a32942a482ba2fbd45bb82787915993",
+  "notes": "Güncelleme sonrası otomatik yeniden başlatma düzeltildi; güncelleme adımları %TEMP%\\VenoX-update\u0007pply.log dosyasına yazılır.",
   "published": "2026-12-19"
 }
