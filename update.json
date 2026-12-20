@@ -1,7 +1,7 @@
 {
-  "version": "2.1.4",
-  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v2.1.4/VenoX.Launcher.exe",
-  "sha256": "8b69a4e0fad29f8899e1a44c5963cab63fc9f7730b06ee7361dd8a2186b9ed58",
-  "notes": "FPS ortalamalari (FG ile/temel) oyun kapandiktan sonra gosterilir; F9 koordinat rozeti duzeltmesi; ilk kurulumda Vodka verisi devralma sorusu; Grafik Ayarlari cerceveli satirlar; Galeri tarih filtresi ve tarih aramasi; akici zoom; Modlar sayfasinda aciklamali mod kartlari ve ac/kapa.",
+  "version": "2.1.5",
+  "url": "https://github.com/Nullxdev/venox-launcher/releases/download/v2.1.5/VenoX.Launcher.exe",
+  "sha256": "bdbc945be77a47ac165346bcb11459d16fa279be4a93c582131ffa05dee0f78f",
+  "notes": "Self-update test sürümü 2.1.5.",
   "published": "2026-12-20"
 }
